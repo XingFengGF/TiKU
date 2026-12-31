@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.gaokaoaiplanner.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/planFragment"
+        android:name="com.example.gaokaoaiplanner.ui.plan.PlanFragment"
+        android:label="@string/nav_plan" />
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.example.gaokaoaiplanner.ui.stats.StatsFragment"
+        android:label="@string/nav_stats">
+        <action
+            android:id="@+id/action_stats_to_add_score"
+            app:destination="@id/addScoreFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addScoreFragment"
+        android:name="com.example.gaokaoaiplanner.ui.stats.AddScoreFragment"
+        android:label="添加成绩" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.gaokaoaiplanner.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings">
+        <action
+            android:id="@+id/action_settings_to_ai_test"
+            app:destination="@id/aiTestFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aiTestFragment"
+        android:name="com.example.gaokaoaiplanner.ui.settings.AiTestFragment"
+        android:label="AI 分类测试" />
+
+    <fragment
+        android:id="@+id/examUploadFragment"
+        android:name="com.example.gaokaoaiplanner.ui.exam.ExamUploadFragment"
+        android:label="上传试卷">
+        <action
+            android:id="@+id/action_exam_upload_to_exam_confirm"
+            app:destination="@id/examConfirmFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/wrongQuestionListFragment"
+        android:name="com.example.gaokaoaiplanner.ui.wrong.WrongQuestionListFragment"
+        android:label="错题本">
+        <action
+            android:id="@+id/action_wrong_list_to_detail"
+            app:destination="@id/wrongQuestionDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_wrong_list_to_organize"
+            app:destination="@id/wrongOrganizeFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/wrongOrganizeFragment"
+        android:name="com.example.gaokaoaiplanner.ui.wrong.WrongOrganizeFragment"
+        android:label="错题智能整理" />
+
+    <fragment
+        android:id="@+id/wrongQuestionDetailFragment"
+        android:name="com.example.gaokaoaiplanner.ui.wrong.WrongQuestionDetailFragment"
+        android:label="错题详情">
+        <argument
+            android:name="wrongQuestionId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exportCenterFragment"
+        android:name="com.example.gaokaoaiplanner.ui.export.ExportCenterFragment"
+        android:label="导出中心" />
+
+    <fragment
+        android:id="@+id/analysisFragment"
+        android:name="com.example.gaokaoaiplanner.ui.analysis.AnalysisFragment"
+        android:label="能力分析报告" />
+
+    <fragment
+        android:id="@+id/knowledgeTreeFragment"
+        android:name="com.example.gaokaoaiplanner.ui.knowledge.KnowledgeTreeFragment"
+        android:label="知识点导航" />
+
+    <fragment
+        android:id="@+id/examConfirmFragment"
+        android:name="com.example.gaokaoaiplanner.ui.exam.ExamConfirmFragment"
+        android:label="识别结果确认">
+        <argument
+            android:name="imageUri"
+            app:argType="string" />
+        <argument
+            android:name="questions"
+            app:argType="com.example.gaokaoaiplanner.model.ExamQuestionItem[]" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/gaokaoDayFragment"
+        android:name="com.example.gaokaoaiplanner.ui.gaokao.GaokaoDayFragment"
+        android:label="高考当日" />
+
+    <fragment
+        android:id="@+id/tikuQuestionBankFragment"
+        android:name="com.example.gaokaoaiplanner.ui.tiku.TikuQuestionBankFragment"
+        android:label="题库组卷" />
+
+    <fragment
+        android:id="@+id/adaptiveTestFragment"
+        android:name="com.example.gaokaoaiplanner.ui.assessment.AdaptiveTestFragment"
+        android:label="自适应测试" />
+
+    <fragment
+        android:id="@+id/quickAssessmentFragment"
+        android:name="com.example.gaokaoaiplanner.ui.onboarding.QuickAssessmentFragment"
+        android:label="快速评估" />
+
+    <fragment
+        android:id="@+id/learningPathFragment"
+        android:name="com.example.gaokaoaiplanner.ui.path.LearningPathFragment"
+        android:label="AI学习路径">
+        <argument
+            android:name="subject"
+            app:argType="string"
+            android:defaultValue="数学" />
+    </fragment>
+
+</navigation>

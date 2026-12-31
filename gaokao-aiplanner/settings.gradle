@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+        maven { url 'https://repo.huaweicloud.com/repository/google/' }
+        maven { url 'https://repo.huaweicloud.com/repository/gradle-plugin/' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        mavenCentral()  // ONNX Runtime and other Maven dependencies
+        maven { url 'https://repo.huaweicloud.com/repository/maven/' }
+        maven { url 'https://repo.huaweicloud.com/repository/google/' }
+        maven { url 'https://jitpack.io' }  // MPAndroidChart & llama.cpp
+    }
+}
+rootProject.name = "GaokaoAIPlanner"
+include ':app'

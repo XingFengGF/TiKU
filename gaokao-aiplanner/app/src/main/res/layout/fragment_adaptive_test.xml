@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".ui.assessment.AdaptiveTestFragment">
+
+    <!-- 测试标题 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="深度自适应测试"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- 开始测试容器 -->
+    <LinearLayout
+        android:id="@+id/startTestContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@android:color/background_light"
+        android:elevation="4dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvQuestionCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="共 0 道题目"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnStartTest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="开始测试"
+            android:textSize="18sp"
+            android:paddingHorizontal="32dp"
+            android:paddingVertical="12dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="@android:color/white"/>
+
+    </LinearLayout>
+
+    <!-- 测试容器 -->
+    <LinearLayout
+        android:id="@+id/testContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- 测试状态 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvTestStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="测试进度: 0/20"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvCurrentTheta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="当前能力: 0.00"
+                android:textSize="14sp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStandardError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="标准误: 1.000"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 题目内容 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/background_light"
+            android:padding="16dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/tvQuestionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="题目内容"
+                android:textSize="18sp"
+                android:lineSpacingMultiplier="1.2"
+            android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvQuestionKnowledgePoint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="知识点: 未知"
+                android:textSize="14sp"
+                android:textColor="@android:color/secondary_text_dark"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/tvQuestionDifficulty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="难度: 未知"
+                android:textSize="14sp"
+                android:textColor="@android:color/secondary_text_dark"/>
+
+        </LinearLayout>
+
+        <!-- 答案选择 -->
+        <RadioGroup
+            android:id="@+id/radioGroupAnswer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/radioCorrect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="正确"
+                android:textSize="16sp"
+                android:padding="12dp"/>
+
+            <RadioButton
+                android:id="@+id/radioIncorrect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="错误"
+                android:textSize="16sp"
+                android:padding="12dp"/>
+
+        </RadioGroup>
+
+        <!-- 答题结果 -->
+        <LinearLayout
+            android:id="@+id/answerResultContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/background_light"
+            android:padding="16dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tvAnswerResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="回答正确！"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_green_dark"/>
+
+        </LinearLayout>
+
+        <!-- 按钮组 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp">
+
+            <Button
+                android:id="@+id/btnSubmitAnswer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="提交答案"
+                android:backgroundTint="@color/primary"
+                android:textColor="@android:color/white"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="12dp"/>
+
+            <Button
+                android:id="@+id/btnNextQuestion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="下一题"
+                android:backgroundTint="@color/primary"
+                android:textColor="@android:color/white"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="12dp"/>
+
+            <Button
+                android:id="@+id/btnFinishTest"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="结束测试"
+                android:backgroundTint="@color/secondary"
+                android:textColor="@android:color/white"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="12dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 报告容器 -->
+    <LinearLayout
+        android:id="@+id/reportContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="测试报告"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 报告内容 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/background_light"
+            android:padding="16dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvReportAbilityScore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="能力分: 0"
+                android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvReportAccuracy"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="准确率: 0%"
+                android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvReportCorrectCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="正确: 0/0"
+                android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvReportTestLength"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="测试长度: 0"
+                android:textSize="16sp"/>
+
+        </LinearLayout>
+
+        <!-- 错误模式 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/background_light"
+            android:padding="16dp"
+            android:elevation="2dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="错误模式"
+                android:textSize="16sp"
+                android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvErrorPatterns"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="无错误"
+                android:textSize="14sp"
+                android:lineSpacingMultiplier="1.2"/>
+
+        </LinearLayout>
+
+        <!-- 推荐 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@android:color/background_light"
+            android:padding="16dp"
+            android:elevation="2dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="学习推荐"
+                android:textSize="16sp"
+                android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvRecommendations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="无推荐"
+                android:textSize="14sp"
+                android:lineSpacingMultiplier="1.2"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">首页</string>
+    <string name="nav_plan">计划</string>
+    <string name="nav_stats">统计</string>
+    <string name="nav_settings">设置</string>
+    
+    <!-- 高考日心理调节提示 -->
+    <string name="psychology_tips">1. 深呼吸法：缓慢吸气4秒，屏住呼吸2秒，缓慢呼气6秒，重复3-5次
+
+2. 积极自我暗示：告诉自己“我已经准备充分，我能行”
+
+3. 专注当下：不要想过去的考试，也不要想未来的考试，专注于当前的题目
+
+4. 时间管理：合理分配答题时间，先易后难
+
+5. 放松技巧：如果感到紧张，可以轻轻捏一下自己的手指，转移注意力</string>
+</resources>

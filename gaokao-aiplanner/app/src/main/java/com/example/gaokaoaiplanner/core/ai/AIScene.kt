@@ -1,0 +1,13 @@
+package com.example.gaokaoaiplanner.core.ai
+
+enum class AIScene {
+    MORNING_MOTIVATION,
+    DAY_MOTIVATION,
+    NIGHT_MOTIVATION,
+    LOW_ENERGY_WARNING,
+    HIGH_ENERGY_ENCOURAGE,
+    DAILY_BRIEFING,
+    RECOVERY_SUGGESTION,
+    EXAM_ANALYSIS,
+    FEW_SHOT_TRACING
+}

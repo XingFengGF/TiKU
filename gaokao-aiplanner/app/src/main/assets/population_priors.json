@@ -1,0 +1,150 @@
+{
+  "数学": {
+    "函数导数": {
+      "averageMastery": 0.42,
+      "variance": 0.15,
+      "correlation": 0.75
+    },
+    "立体几何": {
+      "averageMastery": 0.58,
+      "variance": 0.12,
+      "correlation": 0.65
+    },
+    "解析几何": {
+      "averageMastery": 0.45,
+      "variance": 0.18,
+      "correlation": 0.70
+    },
+    "数列": {
+      "averageMastery": 0.52,
+      "variance": 0.14,
+      "correlation": 0.60
+    },
+    "三角函数": {
+      "averageMastery": 0.61,
+      "variance": 0.11,
+      "correlation": 0.55
+    },
+    "概率统计": {
+      "averageMastery": 0.65,
+      "variance": 0.10,
+      "correlation": 0.50
+    },
+    "不等式": {
+      "averageMastery": 0.48,
+      "variance": 0.16,
+      "correlation": 0.65
+    },
+    "向量": {
+      "averageMastery": 0.55,
+      "variance": 0.13,
+      "correlation": 0.58
+    }
+  },
+  "物理": {
+    "力学": {
+      "averageMastery": 0.45,
+      "variance": 0.17,
+      "correlation": 0.80
+    },
+    "电磁学": {
+      "averageMastery": 0.38,
+      "variance": 0.19,
+      "correlation": 0.75
+    },
+    "光学": {
+      "averageMastery": 0.62,
+      "variance": 0.12,
+      "correlation": 0.50
+    },
+    "热学": {
+      "averageMastery": 0.58,
+      "variance": 0.13,
+      "correlation": 0.45
+    },
+    "原子物理": {
+      "averageMastery": 0.65,
+      "variance": 0.11,
+      "correlation": 0.40
+    },
+    "动量能量": {
+      "averageMastery": 0.42,
+      "variance": 0.18,
+      "correlation": 0.78
+    },
+    "电路": {
+      "averageMastery": 0.52,
+      "variance": 0.15,
+      "correlation": 0.65
+    }
+  },
+  "化学": {
+    "有机化学": {
+      "averageMastery": 0.55,
+      "variance": 0.14,
+      "correlation": 0.65
+    },
+    "无机化学": {
+      "averageMastery": 0.62,
+      "variance": 0.12,
+      "correlation": 0.60
+    },
+    "化学平衡": {
+      "averageMastery": 0.48,
+      "variance": 0.16,
+      "correlation": 0.70
+    },
+    "电化学": {
+      "averageMastery": 0.50,
+      "variance": 0.15,
+      "correlation": 0.68
+    },
+    "化学反应原理": {
+      "averageMastery": 0.45,
+      "variance": 0.17,
+      "correlation": 0.72
+    },
+    "化学实验": {
+      "averageMastery": 0.58,
+      "variance": 0.13,
+      "correlation": 0.55
+    }
+  },
+  "生物": {
+    "细胞生物学": {
+      "averageMastery": 0.65,
+      "variance": 0.11,
+      "correlation": 0.60
+    },
+    "遗传学": {
+      "averageMastery": 0.48,
+      "variance": 0.16,
+      "correlation": 0.75
+    },
+    "生态学": {
+      "averageMastery": 0.62,
+      "variance": 0.12,
+      "correlation": 0.55
+    },
+    "生物进化": {
+      "averageMastery": 0.58,
+      "variance": 0.13,
+      "correlation": 0.50
+    },
+    "神经系统": {
+      "averageMastery": 0.52,
+      "variance": 0.15,
+      "correlation": 0.65
+    },
+    "免疫系统": {
+      "averageMastery": 0.55,
+      "variance": 0.14,
+      "correlation": 0.62
+    },
+    "生物技术": {
+      "averageMastery": 0.50,
+      "variance": 0.16,
+      "correlation": 0.68
+    }
+  }
+}

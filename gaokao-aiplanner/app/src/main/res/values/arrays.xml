@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="subjects_array">
+        <item>数学</item>
+        <item>物理</item>
+        <item>化学</item>
+        <item>生物</item>
+        <item>语文</item>
+        <item>英语</item>
+    </string-array>
+
+    <string-array name="subject_array">
+        <item>全部学科</item>
+        <item>数学</item>
+        <item>物理</item>
+        <item>化学</item>
+        <item>生物</item>
+        <item>语文</item>
+        <item>英语</item>
+    </string-array>
+    
+    <string-array name="difficulty_array">
+        <item>不限</item>
+        <item>1 - 很简单</item>
+        <item>2 - 简单</item>
+        <item>3 - 中等</item>
+        <item>4 - 较难</item>
+        <item>5 - 很难</item>
+    </string-array>
+</resources>

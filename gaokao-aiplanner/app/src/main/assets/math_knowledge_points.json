@@ -1,0 +1,307 @@
+[
+  {
+    "subject": "数学",
+    "knowledgePoint": "第一章 集合与常用逻辑用语",
+    "level": 1,
+    "sortOrder": 1,
+    "children": [
+      {
+        "knowledgePoint": "第一节 集合的概念与运算",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 常用逻辑用语",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 集合的基本运算",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 命题与逻辑联结词",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第二章 函数",
+    "level": 1,
+    "sortOrder": 2,
+    "children": [
+      {
+        "knowledgePoint": "第一节 函数的概念与性质",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 基本初等函数",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 函数的定义域与值域",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 函数的单调性与奇偶性",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 指数与对数函数",
+        "level": 3,
+        "sortOrder": 3
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第三章 导数及其应用",
+    "level": 1,
+    "sortOrder": 3,
+    "children": [
+      {
+        "knowledgePoint": "第一节 导数的概念与运算",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 导数的应用",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 导数的几何意义",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 函数的单调性与极值",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 导数与不等式",
+        "level": 3,
+        "sortOrder": 3
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第四章 三角函数",
+    "level": 1,
+    "sortOrder": 4,
+    "children": [
+      {
+        "knowledgePoint": "第一节 三角函数的概念",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 三角恒等变换",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 三角函数的图像与性质",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 三角恒等变换",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第五章 平面向量",
+    "level": 1,
+    "sortOrder": 5,
+    "children": [
+      {
+        "knowledgePoint": "第一节 向量的概念与运算",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 向量的应用",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 向量的数量积",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 向量的坐标运算",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第六章 数列",
+    "level": 1,
+    "sortOrder": 6,
+    "children": [
+      {
+        "knowledgePoint": "第一节 等差数列与等比数列",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 数列的求和",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 等差数列与等比数列的基本运算",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 数列的求和方法",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 数列的综合应用",
+        "level": 3,
+        "sortOrder": 3
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第七章 不等式",
+    "level": 1,
+    "sortOrder": 7,
+    "children": [
+      {
+        "knowledgePoint": "第一节 不等式的基本性质",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 不等式的解法",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 一元二次不等式",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 线性规划",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第八章 立体几何",
+    "level": 1,
+    "sortOrder": 8,
+    "children": [
+      {
+        "knowledgePoint": "第一节 空间几何体",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 空间点、线、面的位置关系",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 空间几何体的表面积与体积",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 空间中的平行与垂直",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 空间角与距离",
+        "level": 3,
+        "sortOrder": 3
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第九章 解析几何",
+    "level": 1,
+    "sortOrder": 9,
+    "children": [
+      {
+        "knowledgePoint": "第一节 直线与圆",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 圆锥曲线",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 直线与圆的位置关系",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 椭圆、双曲线、抛物线",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 圆锥曲线的综合应用",
+        "level": 3,
+        "sortOrder": 3
+      }
+    ]
+  },
+  {
+    "subject": "数学",
+    "knowledgePoint": "第十章 概率与统计",
+    "level": 1,
+    "sortOrder": 10,
+    "children": [
+      {
+        "knowledgePoint": "第一节 概率",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 统计",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 古典概型与几何概型",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 统计图表与数据处理",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  }
+]

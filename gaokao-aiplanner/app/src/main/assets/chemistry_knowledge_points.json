@@ -1,0 +1,282 @@
+[
+  {
+    "subject": "化学",
+    "knowledgePoint": "第一章 化学基本概念",
+    "level": 1,
+    "sortOrder": 1,
+    "children": [
+      {
+        "knowledgePoint": "第一节 物质的组成、性质和分类",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 化学用语",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 物质的分类与转化",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 化学用语的正确使用",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第二章 化学计量",
+    "level": 1,
+    "sortOrder": 2,
+    "children": [
+      {
+        "knowledgePoint": "第一节 物质的量",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 气体摩尔体积",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 物质的量的计算",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 阿伏伽德罗常数的应用",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第三章 原子结构与元素周期律",
+    "level": 1,
+    "sortOrder": 3,
+    "children": [
+      {
+        "knowledgePoint": "第一节 原子结构",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 元素周期律与元素周期表",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 原子结构与核外电子排布",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 元素周期律的应用",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第四章 化学键与分子结构",
+    "level": 1,
+    "sortOrder": 4,
+    "children": [
+      {
+        "knowledgePoint": "第一节 化学键",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 分子结构与性质",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 化学键的类型与判断",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 分子的空间构型",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第五章 化学反应与能量",
+    "level": 1,
+    "sortOrder": 5,
+    "children": [
+      {
+        "knowledgePoint": "第一节 化学反应的热效应",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 电化学基础",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 热化学方程式的书写",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 原电池与电解池",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第六章 化学反应速率与化学平衡",
+    "level": 1,
+    "sortOrder": 6,
+    "children": [
+      {
+        "knowledgePoint": "第一节 化学反应速率",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 化学平衡",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 化学反应速率的计算",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 化学平衡的移动",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第七章 水溶液中的离子平衡",
+    "level": 1,
+    "sortOrder": 7,
+    "children": [
+      {
+        "knowledgePoint": "第一节 弱电解质的电离",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 水的电离与溶液的pH",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 弱电解质的电离平衡",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 溶液的酸碱性与pH计算",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第八章 常见无机物及其应用",
+    "level": 1,
+    "sortOrder": 8,
+    "children": [
+      {
+        "knowledgePoint": "第一节 金属及其化合物",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 非金属及其化合物",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 金属元素的性质",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 非金属元素的性质",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第九章 有机化学基础",
+    "level": 1,
+    "sortOrder": 9,
+    "children": [
+      {
+        "knowledgePoint": "第一节 有机化合物的分类与命名",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 烃及其衍生物",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 有机物的结构与性质",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 有机合成与推断",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "化学",
+    "knowledgePoint": "第十章 化学实验基础",
+    "level": 1,
+    "sortOrder": 10,
+    "children": [
+      {
+        "knowledgePoint": "第一节 化学实验基本操作",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 物质的检验、分离与提纯",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 化学实验基本操作",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 物质的检验与分离",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  }
+]

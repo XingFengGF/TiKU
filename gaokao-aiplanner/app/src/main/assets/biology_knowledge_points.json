@@ -1,0 +1,282 @@
+[
+  {
+    "subject": "生物",
+    "knowledgePoint": "第一章 细胞的分子组成",
+    "level": 1,
+    "sortOrder": 1,
+    "children": [
+      {
+        "knowledgePoint": "第一节 组成细胞的元素和化合物",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 蛋白质与核酸",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 细胞的分子组成",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 蛋白质的结构与功能",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第二章 细胞的结构",
+    "level": 1,
+    "sortOrder": 2,
+    "children": [
+      {
+        "knowledgePoint": "第一节 细胞的基本结构",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 细胞膜与细胞器",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 细胞结构的识别",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 细胞器的功能",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第三章 细胞的代谢",
+    "level": 1,
+    "sortOrder": 3,
+    "children": [
+      {
+        "knowledgePoint": "第一节 酶与ATP",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 细胞呼吸与光合作用",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 酶的特性与影响因素",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 光合作用与细胞呼吸",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第四章 细胞的生命历程",
+    "level": 1,
+    "sortOrder": 4,
+    "children": [
+      {
+        "knowledgePoint": "第一节 细胞的增殖",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 细胞的分化、衰老与凋亡",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 细胞周期与有丝分裂",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 细胞分化与全能性",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第五章 遗传的基本规律",
+    "level": 1,
+    "sortOrder": 5,
+    "children": [
+      {
+        "knowledgePoint": "第一节 孟德尔遗传定律",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 伴性遗传",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 基因的分离定律",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 基因的自由组合定律",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第六章 基因的本质与表达",
+    "level": 1,
+    "sortOrder": 6,
+    "children": [
+      {
+        "knowledgePoint": "第一节 DNA的结构与复制",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 基因的表达",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 DNA的结构与复制",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 转录与翻译",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第七章 变异与进化",
+    "level": 1,
+    "sortOrder": 7,
+    "children": [
+      {
+        "knowledgePoint": "第一节 基因突变与基因重组",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 生物进化",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 基因突变与染色体变异",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 现代生物进化理论",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第八章 内环境与稳态",
+    "level": 1,
+    "sortOrder": 8,
+    "children": [
+      {
+        "knowledgePoint": "第一节 内环境与稳态",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 神经调节与体液调节",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 内环境的组成与稳态",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 神经调节的基本方式",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第九章 免疫调节",
+    "level": 1,
+    "sortOrder": 9,
+    "children": [
+      {
+        "knowledgePoint": "第一节 免疫系统的组成",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 免疫调节的过程",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 体液免疫与细胞免疫",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 免疫失调与免疫应用",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  },
+  {
+    "subject": "生物",
+    "knowledgePoint": "第十章 生态系统",
+    "level": 1,
+    "sortOrder": 10,
+    "children": [
+      {
+        "knowledgePoint": "第一节 生态系统的结构",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 生态系统的功能",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 生态系统的结构与功能",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 生态系统的稳定性",
+        "level": 3,
+        "sortOrder": 2
+      }
+    ]
+  }
+]

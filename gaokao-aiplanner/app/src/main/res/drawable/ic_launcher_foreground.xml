@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Book icon representing study/education -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,40 L36,68 L54,72 L54,44 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,40 L72,68 L54,72 L54,44 Z" />
+
+    <!-- AI spark on top -->
+    <path
+        android:fillColor="#FFD60A"
+        android:pathData="M54,30 L55.5,34 L60,34 L56.5,37 L58,41 L54,38 L50,41 L51.5,37 L48,34 L52.5,34 Z" />
+</vector>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 主要颜色 -->
+    <color name="primary">#D8B4FE</color>
+    <color name="primary_container">#4A4458</color>
+    <color name="primary_fixed">#EADDFF</color>
+    <color name="primary_fixed_dark">#21005D</color>
+    <color name="primary_inverse">#381E72</color>
+
+    <!-- Material Design 3 次要颜色 -->
+    <color name="secondary">#CCC2DC</color>
+    <color name="secondary_container">#4A4458</color>
+    <color name="secondary_fixed">#E8DEF8</color>
+    <color name="secondary_fixed_dark">#1E192B</color>
+    <color name="secondary_inverse">#332D41</color>
+
+    <!-- Material Design 3 第三颜色 -->
+    <color name="tertiary">#FECDD3</color>
+    <color name="tertiary_container">#59424E</color>
+    <color name="tertiary_fixed">#FFD8E4</color>
+    <color name="tertiary_fixed_dark">#370B1E</color>
+    <color name="tertiary_inverse">#492532</color>
+
+    <!-- Material Design 3 错误颜色 -->
+    <color name="error">#F2B8B5</color>
+    <color name="error_container">#410E0B</color>
+    <color name="error_fixed">#F9DEDC</color>
+    <color name="error_fixed_dark">#410E0B</color>
+    <color name="error_inverse">#691410</color>
+
+    <!-- Material Design 3 中性颜色 -->
+    <color name="surface">#121212</color>
+    <color name="surface_dark">#000000</color>
+    <color name="surface_bright">#2A2A2A</color>
+    <color name="surface_dim">#121212</color>
+    <color name="surface_container_lowest">#0A0A0A</color>
+    <color name="surface_container_low">#1A1A1A</color>
+    <color name="surface_container">#212121</color>
+    <color name="surface_container_high">#2C2C2C</color>
+    <color name="surface_container_highest">#383838</color>
+
+    <!-- Material Design 3 文本颜色 -->
+    <color name="on_primary">#381E72</color>
+    <color name="on_primary_container">#EADDFF</color>
+    <color name="on_secondary">#332D41</color>
+    <color name="on_secondary_container">#E8DEF8</color>
+    <color name="on_tertiary">#492532</color>
+    <color name="on_tertiary_container">#FFD8E4</color>
+    <color name="on_error">#691410</color>
+    <color name="on_error_container">#F9DEDC</color>
+    <color name="on_surface">#FFFFFF</color>
+    <color name="on_surface_variant">#E0E0E0</color>
+    <color name="on_inverse_surface">#121212</color>
+
+    <!-- Material Design 3 边框和分割线 -->
+    <color name="outline">#757575</color>
+    <color name="outline_variant">#424242</color>
+    <color name="scrim">#000000</color>
+
+    <!-- 兼容性颜色 -->
+    <color name="white">#121212</color>
+    <color name="black">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0E0</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="background_page">#121212</color>
+    <color name="background_card">#212121</color>
+    
+    <!-- 特殊用途颜色 -->
+    <color name="warning_text">#FFD54F</color>
+    <color name="warning">#FFA000</color>
+    <color name="warning_light">#FFE082</color>
+    <color name="error_chip_background">#410E0B</color>
+    <color name="error_chip_text">#F2B8B5</color>
+    <color name="primary_light">#D8B4FE</color>
+    <color name="divider">#424242</color>
+
+    <!-- 旧版iOS颜色（保持兼容性） -->
+    <color name="ios_background">#121212</color>
+    <color name="ios_primary">#0A84FF</color>
+    <color name="ios_primary_light">#4DA3FF</color>
+    <color name="ios_primary_dark">#0055B3</color>
+    <color name="ios_secondary">#5E5CE6</color>
+    <color name="ios_success">#30D158</color>
+    <color name="ios_warning">#FF9F0A</color>
+    <color name="ios_error">#FF453A</color>
+    <color name="ios_gray_1">#9E9E9E</color>
+    <color name="ios_gray_2">#757575</color>
+    <color name="ios_gray_3">#616161</color>
+    <color name="ios_gray_4">#424242</color>
+    <color name="ios_gray_5">#303030</color>
+    <color name="ios_gray_6">#1E1E1E</color>
+    <color name="ios_dark_background">#121212</color>
+    <color name="ios_dark_secondary_background">#1E1E1E</color>
+    <color name="ios_dark_tertiary_background">#303030</color>
+    <color name="ios_dark_card">#212121</color>
+    <color name="ios_dark_text_primary">#FFFFFF</color>
+    <color name="ios_dark_text_secondary">#E0E0E0</color>
+    <color name="ios_dark_text_tertiary">#9E9E9E</color>
+</resources>

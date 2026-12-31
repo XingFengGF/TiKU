@@ -1,0 +1,1223 @@
+[
+  {
+    "subject": "物理",
+    "knowledgePoint": "第一章 直线运动",
+    "level": 1,
+    "sortOrder": 1,
+    "children": [
+      {
+        "knowledgePoint": "第一节 描述运动的基本概念",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 运动图像",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 匀变速直线运动",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型一 基本公式选用\"知三求二\"",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 初速度为0的匀加速直线运动的比例关系",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 运动图像",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 自由落体运动",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 竖直上抛运动",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 刹车陷阱",
+        "level": 3,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型七 追及相遇问题",
+        "level": 3,
+        "sortOrder": 7
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第二章 相互作用",
+    "level": 1,
+    "sortOrder": 2,
+    "children": [
+      {
+        "knowledgePoint": "第一节 认识力",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 常见的力",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 弹力基本元素",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 力的合成与分解",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 共点力的平衡",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型一 共点力的平衡（受力分析）",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 斜面+滑块模型",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 斜面+滑块+外力模型",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 多体平衡",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 绳杆问题",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 动态平衡",
+        "level": 3,
+        "sortOrder": 6,
+        "children": [
+          {
+            "knowledgePoint": "一、解析法",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、动态三角形",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、相似三角形",
+            "level": 4,
+            "sortOrder": 3
+          },
+          {
+            "knowledgePoint": "四、矢量圆",
+            "level": 4,
+            "sortOrder": 4
+          },
+          {
+            "knowledgePoint": "五、正弦定理法",
+            "level": 4,
+            "sortOrder": 5
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型七 晾衣绳",
+        "level": 3,
+        "sortOrder": 7
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第三章 牛顿运动定律",
+    "level": 1,
+    "sortOrder": 3,
+    "children": [
+      {
+        "knowledgePoint": "第一节 牛顿第一定律",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 牛顿第二定律",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 牛顿第三定律",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型一 动力学的两类基本问题",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 不同轨迹比较时间模型（内含等时圆模型）",
+        "level": 3,
+        "sortOrder": 2,
+        "children": [
+          {
+            "knowledgePoint": "一、比较小球沿不同斜面下滑时间",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、等时圆模型（二级结论）",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型三 超重和失重",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 弹力的突变",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 绳子倾角模型",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 一静一动",
+        "level": 3,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型七 连接体模型（一）：动力分配",
+        "level": 3,
+        "sortOrder": 7,
+        "children": [
+          {
+            "knowledgePoint": "一、简单连接体问题的常规解法",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、连接体的动力分配（二级结论）",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型八 连接体模型（二）：复杂连接体",
+        "level": 3,
+        "sortOrder": 8
+      },
+      {
+        "knowledgePoint": "模型九 \"板—块\"滑动模型",
+        "level": 3,
+        "sortOrder": 9
+      },
+      {
+        "knowledgePoint": "模型十 传送带的动力学问题",
+        "level": 3,
+        "sortOrder": 10
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第四章 曲线运动",
+    "level": 1,
+    "sortOrder": 4,
+    "children": [
+      {
+        "knowledgePoint": "第一节 曲线运动",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 抛体运动",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 小船过河",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 关联速度问题",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 平抛运动",
+        "level": 3,
+        "sortOrder": 3,
+        "children": [
+          {
+            "knowledgePoint": "一、基础模型",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、斜面——速度角和位移角",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、从斜面平抛的物体的物理量关系",
+            "level": 4,
+            "sortOrder": 3
+          },
+          {
+            "knowledgePoint": "四、斜面最远距离问题",
+            "level": 4,
+            "sortOrder": 4
+          },
+          {
+            "knowledgePoint": "五、圆弧——速度角和位移的关系",
+            "level": 4,
+            "sortOrder": 5
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型四 类平抛运动",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 斜抛运动与类斜抛运动",
+        "level": 3,
+        "sortOrder": 5
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第五章 圆周运动",
+    "level": 1,
+    "sortOrder": 5,
+    "children": [
+      {
+        "knowledgePoint": "第一节 圆周运动",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 离心运动",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型一 传动装置",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 水平圆：圆锥摆",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 水平圆：圆锥筒",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 水平圆：水平圆盘",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 水平圆：火车拐弯",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 竖直圆：绳杆模型",
+        "level": 3,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型七 竖直圆：汽车拱桥",
+        "level": 3,
+        "sortOrder": 7
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第六章 万有引力",
+    "level": 1,
+    "sortOrder": 6,
+    "children": [
+      {
+        "knowledgePoint": "第一节 开普勒三大定律",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 万有引力定律",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 近地卫星、极地卫星、同步卫星",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 宇宙速度",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型一 基本量的求法",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 求中心天体的质量及密度",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 不同轨道卫星参数比较",
+        "level": 3,
+        "sortOrder": 3,
+        "children": [
+          {
+            "knowledgePoint": "一、高轨低速大周期",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、同步卫星、赤道物体与近地卫星的比较",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、卫星轨道的能量问题",
+            "level": 4,
+            "sortOrder": 3
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型四 变轨",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 双星/多星",
+        "level": 3,
+        "sortOrder": 5,
+        "children": [
+          {
+            "knowledgePoint": "一、双星",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、多星（三星、四星）",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型六 考虑地球自转",
+        "level": 3,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型七 天体追及相遇",
+        "level": 3,
+        "sortOrder": 7
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第七章 功与能",
+    "level": 1,
+    "sortOrder": 7,
+    "children": [
+      {
+        "knowledgePoint": "第一节 功和功率",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 势能",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 动能和动能定理",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 机械能守恒定律",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 能量守恒定律",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型一 变力做功",
+        "level": 3,
+        "sortOrder": 1,
+        "children": [
+          {
+            "knowledgePoint": "一、求变力做功常用三种方法",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、图像法",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型二 动能定理的应用",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 机车启动",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 两种重要图像：E_k-x 图和 E-x 图",
+        "level": 3,
+        "sortOrder": 4,
+        "children": [
+          {
+            "knowledgePoint": "一、E_k-x 图像",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、E-x 图像",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、与能量相关的图像问题总结",
+            "level": 4,
+            "sortOrder": 3
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型五 弹簧",
+        "level": 3,
+        "sortOrder": 5,
+        "children": [
+          {
+            "knowledgePoint": "一、弹簧连接单个物体",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、弹簧连接两个物体",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型六 连接体模型：关联速度+动能定理",
+        "level": 3,
+        "sortOrder": 6,
+        "children": [
+          {
+            "knowledgePoint": "一、绳杆连接体",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、链条下滑问题",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型七 板块和子弹打木块的能量问题",
+        "level": 3,
+        "sortOrder": 7
+      },
+      {
+        "knowledgePoint": "模型八 传送带的能量问题",
+        "level": 3,
+        "sortOrder": 8
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第八章 动量",
+    "level": 1,
+    "sortOrder": 8,
+    "children": [
+      {
+        "knowledgePoint": "第一节 动量定理",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 动量守恒定律",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 碰撞",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型一 缓冲模型",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 流体模型",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 人船模型",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 爆炸和类爆炸",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 弹性碰撞",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 非弹性碰撞",
+        "level": 3,
+        "sortOrder": 6,
+        "children": [
+          {
+            "knowledgePoint": "一、完全非弹性碰撞（共速模型）",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、一般的非弹性碰撞",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型七 类碰撞模型",
+        "level": 3,
+        "sortOrder": 7,
+        "children": [
+          {
+            "knowledgePoint": "一、物块以初速度v_0滑到上表面粗糙的木板",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、子弹以初速度打物块",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、两物块由一弹簧连接",
+            "level": 4,
+            "sortOrder": 3
+          },
+          {
+            "knowledgePoint": "四、圆弧槽",
+            "level": 4,
+            "sortOrder": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第九章 静电场",
+    "level": 1,
+    "sortOrder": 9,
+    "children": [
+      {
+        "knowledgePoint": "第一节 电荷",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 库仑定律",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 电场 电场强度",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 静电平衡和静电屏蔽",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 电势能和电势",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "第六节 电容器的电容",
+        "level": 2,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型一 库仑力作用下的平衡问题",
+        "level": 3,
+        "sortOrder": 1,
+        "children": [
+          {
+            "knowledgePoint": "一、两个点电荷的平衡问题",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、三个点电荷的平衡问题",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型二 电场强度",
+        "level": 3,
+        "sortOrder": 2,
+        "children": [
+          {
+            "knowledgePoint": "一、与点电荷有关的场强叠加问题",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、特殊带电体的电场强度问题",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、等量同种电荷&等量异种电荷的电场分布",
+            "level": 4,
+            "sortOrder": 3
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型三 电势差与电场强度的关系",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 运动轨迹综合问题",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 电场中的图像问题",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 带电粒子在电场中的运动",
+        "level": 3,
+        "sortOrder": 6,
+        "children": [
+          {
+            "knowledgePoint": "一、带电粒子在电场中的直线运动",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、带电粒子在匀强电场中的偏转运动",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、带电粒子在电场和重力场的复合场中的圆周运动",
+            "level": 4,
+            "sortOrder": 3
+          },
+          {
+            "knowledgePoint": "四、带电粒子在交变电场中的运动",
+            "level": 4,
+            "sortOrder": 4
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型七 电容器的动态分析",
+        "level": 3,
+        "sortOrder": 7
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第十章 恒定电流",
+    "level": 1,
+    "sortOrder": 10,
+    "children": [
+      {
+        "knowledgePoint": "第一节 电源和电流",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 电阻定律、伏安特性曲线",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 串联电路和并联电路",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 电功和电热",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 闭合电路欧姆定律",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型一 电表改装",
+        "level": 3,
+        "sortOrder": 1,
+        "children": [
+          {
+            "knowledgePoint": "一、电流表和电压表的改装",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、电表改装后的示数、偏角的比较",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型二 电源的功率和效率",
+        "level": 3,
+        "sortOrder": 2,
+        "children": [
+          {
+            "knowledgePoint": "一、纯电阻电路",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、非纯电阻电路（电动机）",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型三 含容电路分析",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 电桥电路分析",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 动态电路分析",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 故障分析",
+        "level": 3,
+        "sortOrder": 6
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第十一章 磁场",
+    "level": 1,
+    "sortOrder": 11,
+    "children": [
+      {
+        "knowledgePoint": "第一节 电与磁的联系",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 磁场",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 常见磁场",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 安培力与洛伦兹力",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 洛伦兹力与现代科技",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型一 磁感应强度的叠加",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 导体运动趋势",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 安培力作用下的平衡问题",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 带电粒子在匀强磁场中的圆周运动",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 边界磁场",
+        "level": 3,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "模型六 动态圆",
+        "level": 3,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "模型七 组合场",
+        "level": 3,
+        "sortOrder": 7
+      },
+      {
+        "knowledgePoint": "模型八 叠加场",
+        "level": 3,
+        "sortOrder": 8
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第十二章 电磁感应",
+    "level": 1,
+    "sortOrder": 12,
+    "children": [
+      {
+        "knowledgePoint": "第一节 电磁感应现象",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 感应电流的判定",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 法拉第电磁感应定律",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 生活中的电磁感应现象",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型一 楞次定律模型",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 电路分析专题",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 图像专题",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 通电自感和断电自感",
+        "level": 3,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型五 单杆模型",
+        "level": 3,
+        "sortOrder": 5,
+        "children": [
+          {
+            "knowledgePoint": "一、单杆有初速度",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、恒力单杆模型",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、单杆在外力作用下匀速/加速/减速",
+            "level": 4,
+            "sortOrder": 3
+          },
+          {
+            "knowledgePoint": "四、含\"容\"单杆模型",
+            "level": 4,
+            "sortOrder": 4
+          },
+          {
+            "knowledgePoint": "五、含\"源\"单杆模型",
+            "level": 4,
+            "sortOrder": 5
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型六 双杆模型",
+        "level": 3,
+        "sortOrder": 6,
+        "children": [
+          {
+            "knowledgePoint": "一、有恒定初速度",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、有恒定外力",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第十三章 交变电流",
+    "level": 1,
+    "sortOrder": 13,
+    "children": [
+      {
+        "knowledgePoint": "第一节 交变电流的产生及其描述",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 感抗和容抗",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 变压器",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 电能的输送",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "模型一 对交变电流的理解和应用",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 交变电流有效值的计算",
+        "level": 3,
+        "sortOrder": 2,
+        "children": [
+          {
+            "knowledgePoint": "一、电流按正弦规律变化时的有效值计算",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、电流按非正弦规律变化时的有效值计算",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型三 变压器的电路动态分析",
+        "level": 3,
+        "sortOrder": 3,
+        "children": [
+          {
+            "knowledgePoint": "一、原副线圈匝数比不变",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、变压器的负载不变",
+            "level": 4,
+            "sortOrder": 2
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型四 远距离输电",
+        "level": 3,
+        "sortOrder": 4
+      }
+    ]
+  },
+  {
+    "subject": "物理",
+    "knowledgePoint": "第十四章 近代物理",
+    "level": 1,
+    "sortOrder": 14,
+    "children": [
+      {
+        "knowledgePoint": "第一节 黑体辐射",
+        "level": 2,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "第二节 光电效应",
+        "level": 2,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "第三节 波粒二象性",
+        "level": 2,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "第四节 核式结构",
+        "level": 2,
+        "sortOrder": 4
+      },
+      {
+        "knowledgePoint": "第五节 量子化模型",
+        "level": 2,
+        "sortOrder": 5
+      },
+      {
+        "knowledgePoint": "第六节 原子核",
+        "level": 2,
+        "sortOrder": 6
+      },
+      {
+        "knowledgePoint": "第七节 核反应",
+        "level": 2,
+        "sortOrder": 7
+      },
+      {
+        "knowledgePoint": "模型一 光电效应图像问题",
+        "level": 3,
+        "sortOrder": 1
+      },
+      {
+        "knowledgePoint": "模型二 能级跃迁",
+        "level": 3,
+        "sortOrder": 2
+      },
+      {
+        "knowledgePoint": "模型三 核反应方程式",
+        "level": 3,
+        "sortOrder": 3
+      },
+      {
+        "knowledgePoint": "模型四 衰变",
+        "level": 3,
+        "sortOrder": 4,
+        "children": [
+          {
+            "knowledgePoint": "一、两种衰变方程式",
+            "level": 4,
+            "sortOrder": 1
+          },
+          {
+            "knowledgePoint": "二、两种衰变在匀强磁场中运动轨迹的判断",
+            "level": 4,
+            "sortOrder": 2
+          },
+          {
+            "knowledgePoint": "三、半衰期的运用",
+            "level": 4,
+            "sortOrder": 3
+          }
+        ]
+      },
+      {
+        "knowledgePoint": "模型五 核能的计算",
+        "level": 3,
+        "sortOrder": 5
+      }
+    ]
+  }
+]
