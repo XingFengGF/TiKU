@@ -1,0 +1,10 @@
+from fpdf import FPDF
+pdf = FPDF()
+pdf.add_page()
+pdf.set_font("Arial", size=12)
+pdf.cell(200, 10, text="1. 已知集合A={x|x>2}，则A的补集是？", ln=True)
+pdf.cell(200, 10, text="A. {x|x<=2}  B. {x|x<2}  C. {x|x>=2}  D. {x|x=2}", ln=True)
+pdf.cell(200, 10, text="解：补集即全集减去A，故选A。", ln=True)
+pdf.cell(200, 10, text="2. 计算 (1+i)^2 的结果。", ln=True)
+pdf.cell(200, 10, text="答案：2i", ln=True)
+pdf.output("/opt/tiku/papers/test.pdf")
